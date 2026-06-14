@@ -1,0 +1,32 @@
+{
+  "name": "discord-message-finder-mcp",
+  "version": "0.1.0",
+  "description": "Read-only Discord MCP server for finding and locating messages.",
+  "type": "module",
+  "bin": {
+    "discord-message-finder-mcp": "./build/index.js"
+  },
+  "scripts": {
+    "build": "tsc && chmod 755 build/index.js",
+    "test": "npm run build && node --test test/*.test.mjs",
+    "start": "node build/index.js"
+  },
+  "keywords": [
+    "mcp",
+    "discord",
+    "search",
+    "model-context-protocol"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.17.0",
+    "zod": "^3.25.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "typescript": "^5.8.0"
+  }
+}
